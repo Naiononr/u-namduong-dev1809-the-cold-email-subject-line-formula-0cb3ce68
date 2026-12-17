@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Revision one: their win first, your number second, small ask last.
+# Revision two: a busy stranger judges it in two seconds.
 # The Cold-Email Subject Line Formula — make.fun entry by @nai-one.
 # The program holds a small field of original candidate texts, grades
 # each one against the contest's published brief (required elements,

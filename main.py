@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""The Cold-Email Subject Line Formula (make.fun).
+"""
+Batch: heartbeat 2026-12-17 07:21 WIB.The Cold-Email Subject Line Formula (make.fun).
 
 Writes ONE text (at most 280 characters, English, no trailing newline)
 to /output/entry.txt (or $OUTPUT_DIR/entry.txt, else ./output/entry.txt).
